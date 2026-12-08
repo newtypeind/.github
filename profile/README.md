@@ -11,7 +11,7 @@
 
 [![Website](https://img.shields.io/badge/Website-newtypeind.com-0A0A0A?style=flat-square)](https://www.newtypeind.com)
 [![Careers](https://img.shields.io/badge/Careers-We're_Hiring-00A86B?style=flat-square)](https://careers.newtypeind.com)
-[![Contact](https://img.shields.io/badge/Contact-contact@newtypeinds.com-0066CC?style=flat-square)](mailto:contact@newtypeinds.com)
+[![Contact](https://img.shields.io/badge/Contact-contact@newtypeind.com-0066CC?style=flat-square)](mailto:contact@newtypeind.com)
 
 </div>
 
@@ -43,7 +43,7 @@ If you want to build software that someone will trust in a fight, we'd like to t
 
 ## Contact
 
-- contact@newtypeinds.com
+- contact@newtypeind.com
 
 <div align="right"><sub><a href="#newtype-industries">↑ Back to top</a></sub></div>
 
@@ -75,7 +75,7 @@ If you want to build software that someone will trust in a fight, we'd like to t
 
 ## 연락처
 
-- contact@newtypeinds.com
+- contact@newtypeind.com
 
 <div align="right"><sub><a href="#newtype-industries">↑ 맨 위로</a></sub></div>
 
